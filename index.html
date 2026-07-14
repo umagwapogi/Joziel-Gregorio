@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joziel Gregorio | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Joziel</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" type="button">Dark</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="greeting">Hello World, I'm</p>
+                <h1>Joziel Gregorio</h1>
+                <h2 class="neon-text hero-title">Web Developer</h2>
+                <p>I build clean, modern, and highly performant web applications using a minimalist design ethos balanced with striking digital aesthetics.</p>
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="neon-text">Me</span></h2>
+            <div class="about-content">
+                <p>I’m a curious and motivated developer who enjoys turning ideas into polished, user-friendly websites. I love learning new technologies and building experiences that are both functional and visually appealing. My work is guided by attention to detail, creativity, and a strong focus on clean design. I’m always looking for opportunities to grow and create meaningful digital products.</p>
+                <p>Outside of coding, I enjoy exploring creative problem-solving and staying inspired by modern design trends and technologies. I believe great websites should feel intuitive, engaging, and memorable for every visitor.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My <span class="neon-text">Skills</span></h2>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-target="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>CSS3</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-target="90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-target="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" data-target="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="neon-text">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Nova Commerce Landing Page</h3>
+                    <p>A modern e-commerce landing page with polished product storytelling, smooth interactions, and a conversion-focused layout.</p>
+                    <a href="#" class="project-link">View Details →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Pulse Analytics Dashboard</h3>
+                    <p>A responsive analytics dashboard that transforms complex data into clear, interactive visuals for better decision-making.</p>
+                    <a href="#" class="project-link">View Details →</a>
+                </div>
+                <div class="project-card">
+                    <h3>FocusFlow Task Planner</h3>
+                    <p>A simple yet elegant task management app designed to help users stay organized with intuitive workflows and a clean UI.</p>
+                    <a href="#" class="project-link">View Details →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title" style="display: block; text-align: center; margin-bottom: 50px;">Get In <span class="neon-text">Touch</span></h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project details..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Joziel Gregorio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
